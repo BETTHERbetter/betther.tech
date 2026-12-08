@@ -10,6 +10,7 @@ BETTHER ne réalise ni DPE ni audit énergétique réglementaire : ses audits so
 
 - [Bureau d'études thermiques à Reims](https://betther.tech/bureau-etude-thermique-reims.html) : présentation, zone d'intervention, déroulement d'une étude.
 - [Étude thermique RE2020](https://betther.tech/construction-neuve.html) : calcul Bbio, Cep, DH, attestations au permis et à l'achèvement, dès 390 € HT.
+- [Attestation d'exemplarité énergétique](https://betther.tech/exemplarite-energetique.html) : étude RE2020 pour le bonus de constructibilité du PLU (jusqu'à 30 % de gabarit), variantes et note d'exemplarité pour le permis de construire.
 - [Rénovation : audit énergétique volontaire et bilan thermique](https://betther.tech/renovation.html) : bilan dès 290 € HT, audit dès 590 € HT.
 - [Bureau d'études fluides](https://betther.tech/fluides.html) : chauffage, CVC, ventilation, eau chaude sanitaire, plomberie, plans 2D, CCTP et DPGF.
 - [Dimensionnement chauffage, PAC et ventilation](https://betther.tech/dimensionnement-chauffage-ventilation.html) : déperditions pièce par pièce (NF EN 12831), puissance de pompe à chaleur, émetteurs, VMC.
@@ -18,6 +19,7 @@ BETTHER ne réalise ni DPE ni audit énergétique réglementaire : ses audits so
 
 ## Études BETTHER
 
+- [Exemplarité énergétique pour deux logements dans le Pays de Gex](https://betther.tech/etude-exemplarite-energetique-pays-de-gex.html)
 - [Rénovation d'une petite maison en pierre vers la classe B](https://betther.tech/etude-renovation-petite-maison-pierre.html)
 - [Rénovation énergétique d'un studio parisien classé F](https://betther.tech/etude-renovation-studio-paris.html)
 
