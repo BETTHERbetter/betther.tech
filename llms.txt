@@ -11,7 +11,7 @@ BETTHER ne réalise ni DPE ni audit énergétique réglementaire : ses audits so
 - [Bureau d'études thermiques à Reims](https://betther.tech/bureau-etude-thermique-reims.html) : présentation, zone d'intervention, déroulement d'une étude.
 - [Étude thermique RE2020](https://betther.tech/construction-neuve.html) : calcul Bbio, Cep, DH, attestations au permis et à l'achèvement, dès 390 € HT.
 - [Attestation d'exemplarité énergétique](https://betther.tech/exemplarite-energetique.html) : étude RE2020 pour le bonus de constructibilité du PLU (jusqu'à 30 % de gabarit), variantes et note d'exemplarité pour le permis de construire.
-- [Rénovation : audit énergétique volontaire et bilan thermique](https://betther.tech/renovation.html) : bilan dès 290 € HT, audit dès 590 € HT.
+- [Rénovation : audit énergétique volontaire et bilan thermique](https://betther.tech/renovation.html) : bilan dès 290 € HT, audit dès 590 € HT. Thermographie, RT existant (élément par élément et globale).
 - [Bureau d'études fluides](https://betther.tech/fluides.html) : chauffage, CVC, ventilation, eau chaude sanitaire, plomberie, plans 2D, CCTP et DPGF.
 - [Dimensionnement chauffage, PAC et ventilation](https://betther.tech/dimensionnement-chauffage-ventilation.html) : déperditions pièce par pièce (NF EN 12831), puissance de pompe à chaleur, émetteurs, VMC.
 - [Simulation thermique dynamique (STD)](https://betther.tech/simulation-thermique-dynamique.html) : simulation heure par heure, confort d'été, besoins et puissances, comparaison de variantes, en neuf et en rénovation, dès 890 € HT.
