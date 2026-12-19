@@ -1,6 +1,7 @@
 /* Formulaire « Demander un devis » des pages prestations.
    Envoi par Web3Forms (site statique, aucun serveur à nous). La clé est publique par conception. */
 (function(){
+  if(window.__devisRapide) return; window.__devisRapide=true;
   var forms=document.querySelectorAll('form.form-rapide'); if(!forms.length) return;
   function telOk(t){ var d=(t||'').replace(/[^0-9+]/g,'').replace(/^\+33/,'0'); return /^0[1-9][0-9]{8}$/.test(d); }
   function envoyer(sujet,corps,email,nom){
